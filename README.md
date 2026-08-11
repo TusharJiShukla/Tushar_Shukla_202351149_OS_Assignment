@@ -1,50 +1,26 @@
-﻿<div align="center">
-  <h1 align="center">Tushar Shukla 202351149 OS Assignment</h1>
-  <h3>Developed by Tushar Shukla</h3>
-</div>
-
-<br/>
-
-## 🚀 Overview
-
-Welcome to the **Tushar Shukla 202351149 OS Assignment** repository! This project was built to solve interesting problems and explore new technologies. Check out the source code to see how it was implemented.
-
-<br/>
-
-## 🛠️ Built With
-
-*This project leverages modern tools and technologies to deliver a robust solution.*
-
-<br/>
-
-## 💻 Getting Started
-
-To get a local copy up and running, follow these simple steps:
-
-1. Clone the repo:
-   `sh
-   git clone https://github.com/TusharJiShukla/Tushar_Shukla_202351149_OS_Assignment.git
-   `
-2. Navigate to the project directory:
-   `sh
-   cd Tushar_Shukla_202351149_OS_Assignment
-   `
-
-<br/>
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the issues page if you want to contribute.
-
-<br/>
-
-## 👤 Author
-
-**Tushar Shukla**
-- GitHub: [@TusharJiShukla](https://github.com/TusharJiShukla)
-- LinkedIn: [Tushar Shukla](https://linkedin.com/in/tushar-shukla)
-- Email: tusharjishukla@gmail.com
-
 <div align="center">
-  <sub>Made with ❤️ by Tushar Shukla</sub>
+  
+# 💻 Operating Systems Assignment
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+Academic assignment demonstrating core Operating Systems concepts through systems programming in C.
 </div>
+
+## 🌟 Features
+- **Systems Programming**: Implementation using core C libraries.
+- **Process Management**: Demonstrates scheduling, memory, or threading concepts.
+- **Optimized C Code**: Contained in `202351149.c`.
+
+## 🚀 Getting Started
+### Compilation & Execution
+1. Open a terminal (preferably Linux/Unix environment).
+2. Compile the code using GCC:
+   ```bash
+   gcc 202351149.c -o os_assignment
+   ```
+3. Run the compiled binary:
+   ```bash
+   ./os_assignment
+   ```
